@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: linear-gradient(90deg, #00ffcc, #0088ff);
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 50px;
+            color: black;
+        }
+
+        nav {
+            background: #1a1a1a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #00ffcc;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .intro h2 {
+            color: #00ffcc;
+            margin-bottom: 15px;
+            font-size: 35px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+        }
+
+        .card {
+            background: #222;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 20px #00ffcc;
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            color: #00ffcc;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .contact h2 {
+            color: #00ffcc;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #1a1a1a;
+            text-align: center;
+            padding: 20px;
+            color: gray;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>MOJE PORTFOLIO</h1>
+    </header>
+
+    <nav>
+        <a href="#">Start</a>
+        <a href="#">Galeria</a>
+        <a href="#">Kontakt</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="intro">
+            <h2>Witaj!</h2>
+            <p>
+                Strona poświęcona komunikacji miejskiej, kolejom i fotografii transportowej.
+            </p>
+        </section>
+
+        <section class="gallery">
+
+            <div class="card">
+                <img src="images/foto1.png.png" alt="EN57">
+                <div class="card-content">
+                    <h3>EN57 SKM Trójmiasto</h3>
+                    <p>Klasyczny skład EN57 w barwach SKM.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/foto2.png.png" alt="Konstal">
+                <div class="card-content">
+                    <h3>Konstal 105Na</h3>
+                    <p>Techniczny tramwaj GAIT.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/foto3.png.png" alt="Mercedes">
+                <div class="card-content">
+                    <h3>Mercedes Conecto</h3>
+                    <p>Autobus komunikacji miejskiej w Bydgoszczy.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="contact">
+            <h2>Kontakt</h2>
+            <p>Discord: straz998_</p>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Moje Portfolio | Wszystkie prawa zastrzeżone
+    </footer>
+
+</body>
+
+</html>
